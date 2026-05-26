@@ -1,0 +1,5 @@
+.agents/
+.codex/
+caros_work/.docx_edit/
+caros_sim/__pycache__/
+*.pyc

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<text x="600" y="42" text-anchor="middle" font-family="Arial" font-size="28">CarOS-A2X Ablation: Mission Success</text>
+<text x="35" y="285" transform="rotate(-90 35,285)" text-anchor="middle" font-family="Arial" font-size="18">Mission success (%)</text>
+<line x1="100" y1="90" x2="100" y2="480" stroke="#333" stroke-width="2"/>
+<line x1="100" y1="480" x2="1160" y2="480" stroke="#333" stroke-width="2"/>
+<line x1="100" y1="480.0" x2="1160" y2="480.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="88" y="485.0" text-anchor="end" font-family="Arial" font-size="14">0.00</text>
+<line x1="100" y1="402.0" x2="1160" y2="402.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="88" y="407.0" text-anchor="end" font-family="Arial" font-size="14">12.40</text>
+<line x1="100" y1="324.0" x2="1160" y2="324.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="88" y="329.0" text-anchor="end" font-family="Arial" font-size="14">24.80</text>
+<line x1="100" y1="246.0" x2="1160" y2="246.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="88" y="251.0" text-anchor="end" font-family="Arial" font-size="14">37.20</text>
+<line x1="100" y1="168.0" x2="1160" y2="168.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="88" y="173.0" text-anchor="end" font-family="Arial" font-size="14">49.60</text>
+<line x1="100" y1="90.0" x2="1160" y2="90.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="88" y="95.0" text-anchor="end" font-family="Arial" font-size="14">62.00</text>
+<rect x="129.2" y="160.2" width="74.2" height="319.8" fill="#2f5597"/>
+<line x1="166.2" y1="155.0" x2="166.2" y2="165.5" stroke="#111" stroke-width="2"/>
+<line x1="156.2" y1="155.0" x2="176.2" y2="155.0" stroke="#111" stroke-width="2"/>
+<line x1="156.2" y1="165.5" x2="176.2" y2="165.5" stroke="#111" stroke-width="2"/>
+<text x="166.2" y="506" text-anchor="middle" font-family="Arial" font-size="14" transform="rotate(18 166.2,506)">CarOS-A2X (Theory PoC)</text>
+<text x="166.2" y="150.2" text-anchor="middle" font-family="Arial" font-size="13">50.83</text>
+<rect x="261.6" y="160.2" width="74.2" height="319.8" fill="#4f81bd"/>
+<line x1="298.8" y1="155.0" x2="298.8" y2="165.5" stroke="#111" stroke-width="2"/>
+<line x1="288.8" y1="155.0" x2="308.8" y2="155.0" stroke="#111" stroke-width="2"/>
+<line x1="288.8" y1="165.5" x2="308.8" y2="165.5" stroke="#111" stroke-width="2"/>
+<text x="298.8" y="506" text-anchor="middle" font-family="Arial" font-size="14" transform="rotate(18 298.8,506)">CarOS-A2X (No hybrid planner)</text>
+<text x="298.8" y="150.2" text-anchor="middle" font-family="Arial" font-size="13">50.83</text>
+<rect x="394.1" y="270.3" width="74.2" height="209.7" fill="#7aa5d2"/>
+<line x1="431.2" y1="259.8" x2="431.2" y2="280.8" stroke="#111" stroke-width="2"/>
+<line x1="421.2" y1="259.8" x2="441.2" y2="259.8" stroke="#111" stroke-width="2"/>
+<line x1="421.2" y1="280.8" x2="441.2" y2="280.8" stroke="#111" stroke-width="2"/>
+<text x="431.2" y="506" text-anchor="middle" font-family="Arial" font-size="14" transform="rotate(18 431.2,506)">Pure openpilot</text>
+<text x="431.2" y="260.3" text-anchor="middle" font-family="Arial" font-size="13">33.33</text>
+<rect x="526.6" y="270.3" width="74.2" height="209.7" fill="#9dc3e6"/>
+<line x1="563.8" y1="259.8" x2="563.8" y2="280.8" stroke="#111" stroke-width="2"/>
+<line x1="553.8" y1="259.8" x2="573.8" y2="259.8" stroke="#111" stroke-width="2"/>
+<line x1="553.8" y1="280.8" x2="573.8" y2="280.8" stroke="#111" stroke-width="2"/>
+<text x="563.8" y="506" text-anchor="middle" font-family="Arial" font-size="14" transform="rotate(18 563.8,506)">Tesla FSD 12.5</text>
+<text x="563.8" y="260.3" text-anchor="middle" font-family="Arial" font-size="13">33.33</text>
+<rect x="659.1" y="265.1" width="74.2" height="214.9" fill="#2f5597"/>
+<line x1="696.2" y1="249.4" x2="696.2" y2="280.8" stroke="#111" stroke-width="2"/>
+<line x1="686.2" y1="249.4" x2="706.2" y2="249.4" stroke="#111" stroke-width="2"/>
+<line x1="686.2" y1="280.8" x2="706.2" y2="280.8" stroke="#111" stroke-width="2"/>
+<text x="696.2" y="506" text-anchor="middle" font-family="Arial" font-size="14" transform="rotate(18 696.2,506)">Waymo Driver</text>
+<text x="696.2" y="255.1" text-anchor="middle" font-family="Arial" font-size="13">34.17</text>
+<rect x="791.6" y="160.2" width="74.2" height="319.8" fill="#4f81bd"/>
+<line x1="828.8" y1="155.0" x2="828.8" y2="165.5" stroke="#111" stroke-width="2"/>
+<line x1="818.8" y1="155.0" x2="838.8" y2="155.0" stroke="#111" stroke-width="2"/>
+<line x1="818.8" y1="165.5" x2="838.8" y2="165.5" stroke="#111" stroke-width="2"/>
+<text x="828.8" y="506" text-anchor="middle" font-family="Arial" font-size="14" transform="rotate(18 828.8,506)">Single LLM (Claude only)</text>
+<text x="828.8" y="150.2" text-anchor="middle" font-family="Arial" font-size="13">50.83</text>
+<rect x="924.1" y="160.2" width="74.2" height="319.8" fill="#7aa5d2"/>
+<line x1="961.2" y1="155.0" x2="961.2" y2="165.5" stroke="#111" stroke-width="2"/>
+<line x1="951.2" y1="155.0" x2="971.2" y2="155.0" stroke="#111" stroke-width="2"/>
+<line x1="951.2" y1="165.5" x2="971.2" y2="165.5" stroke="#111" stroke-width="2"/>
+<text x="961.2" y="506" text-anchor="middle" font-family="Arial" font-size="14" transform="rotate(18 961.2,506)">No inheritance engine</text>
+<text x="961.2" y="150.2" text-anchor="middle" font-family="Arial" font-size="13">50.83</text>
+<rect x="1056.7" y="160.2" width="74.2" height="319.8" fill="#9dc3e6"/>
+<line x1="1093.8" y1="155.0" x2="1093.8" y2="165.5" stroke="#111" stroke-width="2"/>
+<line x1="1083.8" y1="155.0" x2="1103.8" y2="155.0" stroke="#111" stroke-width="2"/>
+<line x1="1083.8" y1="165.5" x2="1103.8" y2="165.5" stroke="#111" stroke-width="2"/>
+<text x="1093.8" y="506" text-anchor="middle" font-family="Arial" font-size="14" transform="rotate(18 1093.8,506)">A2A-only (no MCP)</text>
+<text x="1093.8" y="150.2" text-anchor="middle" font-family="Arial" font-size="13">50.83</text>
+</svg>
